@@ -11,7 +11,7 @@ Conferences relevant to sustainability science and sustainable development. The 
 
 | Conference | Theme | Dates | Location | Submissions |
 |---|---|---|---|---|
-| [Adaptation Futures](https://wasp-adaptation.org/core-initiatives/adaptation-futures-conference) | — | Sep–Nov 2027 (TBD) | Cancún, Mexico | Not yet open |
+| [Adaptation Futures](https://www.unep.org/en/adaptation-futures-conference) | — | Sep–Nov 2027 (TBD) | Cancún, Mexico | Not yet open |
 | [Agriculture, Food, and Human Values Society (AFHVS)](https://www.afhvs.org/) | Just Transformations: Food Systems and Cultures | Jun 7–10, 2026 | Burlington, VT | Closed |
 | [Earth System Governance Conference (ESG)](https://www.uu.se/en/department/earth-sciences/events/archive/2027-09-20-2027-uppsala-conference-on-earth-system-governance) | — | Sep 20–24, 2027 | Uppsala, Sweden | Not yet open |
 | [Forests & Livelihoods: Assessment, Research, and Engagement (FLARE)](https://www.forestlivelihoods.org/2027-flare-annual-meeting-announcement/) | — | Oct 19–23, 2027 *(TBC)* | Kathmandu, Nepal | Not yet open |
